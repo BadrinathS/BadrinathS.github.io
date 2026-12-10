@@ -516,6 +516,32 @@
       white-space: nowrap;
     }
 
+    /* ── Academic Service ── */
+    .service-item {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 10px 16px;
+      border-bottom: 1px solid var(--row-border);
+      transition: background 0.1s;
+    }
+
+    .service-item:first-child { border-top: 1px solid var(--row-border); }
+    .service-item:hover { background: var(--hover-bg); }
+
+    .service-role {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text);
+      flex-shrink: 0;
+    }
+
+    .service-venue {
+      font-size: 0.82rem;
+      color: #10b981;
+      font-weight: 600;
+    }
+
     /* ── Footer ── */
     .site-footer {
       text-align: center;
@@ -578,7 +604,6 @@
         <a href="#about">About</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
-        <a href="#teaching">Teaching</a>
         <button class="theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">
           <i class="fas fa-moon" id="themeIcon"></i>
         </button>
@@ -890,6 +915,15 @@
       </div>
 
     </div><!-- /teaching -->
+
+    <!-- Academic Service -->
+    <div id="academic-service" class="section">
+      <h2 class="section-title">Academic Service</h2>
+      <div class="service-item">
+        <span class="service-role">Reviewer:</span>
+        <span class="service-venue">ICLR, TIP, PAMI, WACV, TMLR</span>
+      </div>
+    </div><!-- /academic-service -->
 
     <footer class="site-footer">
       Template credits: <a href="https://github.com/m-niemeyer/m-niemeyer.github.io" target="_blank">m-niemeyer</a>

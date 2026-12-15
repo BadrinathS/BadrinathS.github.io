@@ -97,6 +97,12 @@ section{padding:88px 0}
 .subsec{display:flex;align-items:center;gap:14px;font-family:"Space Grotesk";font-weight:600;font-size:clamp(19px,2.4vw,23px);color:var(--ink);letter-spacing:-.01em;margin:0 0 26px}
 .subsec::after{content:"";flex:1;height:1px;background:var(--line)}
 .blocktitle{text-align:center;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin:0 auto 18px}
+.related-card{display:grid;grid-template-columns:minmax(0, .8fr) minmax(0, 1.2fr);gap:28px;align-items:center;max-width:900px;margin:0 auto;padding:20px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm)}
+.related-card img{display:block;width:100%;border-radius:10px}
+.related-card h3{font-size:clamp(20px,2.5vw,26px);margin-bottom:10px}
+.related-card p{color:var(--muted);margin-bottom:16px}
+.related-link{display:inline-flex;align-items:center;gap:8px;font-weight:600}
+@media(max-width:680px){.related-card{grid-template-columns:1fr;gap:18px}}
 
 /* reveal */
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -380,6 +386,24 @@ footer a{color:#e9b8ff}
       <table id="qtable"></table>
     </div>
     <p class="tbl-note reveal" id="tblNote"></p>
+  </div>
+</section>
+
+<!-- RELATED WORK -->
+<section id="related-work" class="sec-alt">
+  <div class="wrap">
+    <div class="center" style="margin-bottom:28px">
+      <span class="eyebrow reveal">Related Work</span>
+      <h2 class="sec-title reveal d1">SensitiveSplat (AAAI 2027)</h2>
+    </div>
+    <article class="related-card reveal d1">
+      <img src="../../assets/img/publications/sensitivesplat.png" alt="SensitiveSplat project teaser">
+      <div>
+        <h3>SensitiveSplat: Feed-Forward Controllable 3D Gaussian Splatting via Rendering Sensitivity and Self Distillation</h3>
+        <p>Our related work explores controllable feed-forward 3D Gaussian Splatting through rendering sensitivity and self-distillation.</p>
+        <a class="related-link" href="https://badrinaths.github.io/SensitiveSplat" target="_blank" rel="noopener noreferrer">Visit the SensitiveSplat project page <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
   </div>
 </section>
 
